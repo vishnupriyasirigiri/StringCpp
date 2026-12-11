@@ -108,7 +108,7 @@ my_strupr(s5):EHOLLEHLEH
 my_strlwr(s5):ehollehleh
 my_strchr('l') index in s2:2
 my_strrchr('o') index in s2:4
-my_strstr('ll') index in s2:2
+my_strstr() index in s2:0
 my_strlen(s2):5
 ```
 
